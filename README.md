@@ -4,7 +4,7 @@ Proyecto de aprendizaje del curso "Build an MCP server" (Claude Academy).
 Consulta alertas de casas. **Todos los datos son ficticios.**
 
 ## Qué incluye
-- Herramienta: consultar_alertas
+- Herramientas: consultar_alertas, listar_casas
 - Recurso: alertas://resumen
 - Prompt: revisar_casa
 
